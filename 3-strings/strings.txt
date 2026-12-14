@@ -1,0 +1,39 @@
+Strings
+Strings are arrays of characters. The special character ' \0' (NUL) is used to indicate the end of
+a string.
+Example:
+#include <iostream>
+
+int main()
+{
+    char name[4];
+
+    name[0] = 'S';
+    name[1] = 'a';
+    name[2] = 'm';
+    name[3] = '\0';
+
+    std::cout << name << "\n";
+    return 0;
+}
+name = "Sam"; // Illegal
+Instead  must use the standard library function strcpy to copy the string constant into the
+variable. (strcpy copies the whole string including the end-of string character.) To initialize
+the variable name to "Sam"  would write:
+#include <cstring>   // Modern C++ header for strcpy (instead of <string.h>)
+#include <iostream>  // Needed to print the string with std::cout
+
+char name[4];
+
+int main()           
+{
+    std::strcpy(name, "Sam");
+    std::cout << name << "\n";
+    return 0;
+}                  
+ 
+ 
+ 
+
+This creates a character array four elements long. Note that we had to allocate one character
+for the end-of-string marker.

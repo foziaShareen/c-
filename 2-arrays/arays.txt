@@ -1,0 +1,8 @@
+Arrays
+So far in constructing our building we have named each brick (variable). That is fine for a
+small number of bricks, but what happens when we want to construct something larger? We
+would like to point to a stack of bricks and say, "That's for the left wall. That's brick 1, brick 2,
+brick 3. . . ."
+Arrays allow us to do something similar with variables. An array is a set of consecutive
+memory locations used to store data. Each item in the array is called an element. The number
+of elements in an array is called the dimension of the array
